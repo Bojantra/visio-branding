@@ -1,52 +1,46 @@
 <html>
 <head><title>Visio Branding</title></head>
 <style>
-body{
+body {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    background-color: #f4f4f5;
 }
-    img{
-        width: 90%;
-        margin-block: 2rem;
 
-    }
-    html{
-        background-color: f4f4f5;
-    }
+img {
+    width: 90%;
+    margin-block: 2rem;
+}
 
-    video{
-         width: 90% !important;
-        margin-block: 2rem;
-
-    }
+video {
+    width: 90% !important;
+    margin-block: 2rem;
+}
 </style>
 <body>
 
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201@3x-80.jpg" alt="Artboard 1"/>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201%20copy@3x-80.jpg" alt="Artboard 1 copy"/>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201%20copy%207@3x-80.jpg" alt="Artboard 1 copy 7"/>
 
-    <img src="\Artboard 1@3x-80.jpg"/>
-        <img src="\Artboard 1 copy@3x-80.jpg"/>
-                        <img src="\Artboard 1 copy 7@3x-80.jpg"/>
+    <video id="logoVideo" src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/logo.mp4" loop muted playsinline style="width:90%;margin-block:2rem;"></video>
 
-                <video id="logoVideo" src="\logo.mp4" loop muted playsinline style="width:100%;margin-block:2rem;"></video>
+    <script>
+      const video = document.getElementById('logoVideo');
+      new IntersectionObserver((entries) => {
+        entries[0].isIntersecting ? video.play() : video.pause();
+      }, { threshold: 0.3 }).observe(video);
+    </script>
 
-<script>
-  const video = document.getElementById('logoVideo');
-  new IntersectionObserver((entries) => {
-    entries[0].isIntersecting ? video.play() : video.pause();
-  }, { threshold: 0.3 }).observe(video);
-</script>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201%20copy%202@3x-80.jpg" alt="Artboard 1 copy 2"/>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%206@3x-80.jpg" alt="Artboard 6"/>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201%20copy%204@3x-80.jpg" alt="Artboard 1 copy 4"/>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201%20copy%205@3x-80.jpg" alt="Artboard 1 copy 5"/>
+    <img src="https://raw.githubusercontent.com/Bojantra/visio-branding/main/Artboard%201%20copy%206@3x-80.jpg" alt="Artboard 1 copy 6"/>
 
-
-        <img src="\Artboard 1 copy 2@3x-80.jpg"/>
-                <img src="\Artboard 6@3x-80.jpg"/>
-
-                <img src="\Artboard 1 copy 4@3x-80.jpg"/>
-                                <img src="\Artboard 1 copy 5@3x-80.jpg"/>
-                                                                <img src="\Artboard 1 copy 6@3x-80.jpg"/>
-
-<p>Visio 2026</p>
+    <p>Visio 2026</p>
 
 </body>
 </html>
