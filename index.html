@@ -1,0 +1,52 @@
+<html>
+<head><title>Visio Branding</title></head>
+<style>
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+    img{
+        width: 90%;
+        margin-block: 2rem;
+
+    }
+    html{
+        background-color: f4f4f5;
+    }
+
+    video{
+         width: 90% !important;
+        margin-block: 2rem;
+
+    }
+</style>
+<body>
+
+
+    <img src="/Artboard 1@3x-80.jpg"/>
+        <img src="/Artboard 1 copy@3x-80.jpg"/>
+                        <img src="/Artboard 1 copy 7@3x-80.jpg"/>
+
+                <video id="logoVideo" src="/logo.mp4" loop muted playsinline style="width:100%;margin-block:2rem;"></video>
+
+<script>
+  const video = document.getElementById('logoVideo');
+  new IntersectionObserver((entries) => {
+    entries[0].isIntersecting ? video.play() : video.pause();
+  }, { threshold: 0.3 }).observe(video);
+</script>
+
+
+        <img src="/Artboard 1 copy 2@3x-80.jpg"/>
+                <img src="/Artboard 6@3x-80.jpg"/>
+
+                <img src="/Artboard 1 copy 4@3x-80.jpg"/>
+                                <img src="/Artboard 1 copy 5@3x-80.jpg"/>
+                                                                <img src="/Artboard 1 copy 6@3x-80.jpg"/>
+
+<p>Visio 2026</p>
+
+</body>
+</html>
